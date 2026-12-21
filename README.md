@@ -12,7 +12,7 @@ All Django apps live under `web/apps/`, with shared templates and static assets 
 
 ```text
 task1/
-├── media/                # Uploaded files (ignored in Git)
+├── media/                # Folder tracked via .gitkeep; uploads ignored
 ├── web/
 │   ├── apps/
 │   │   ├── content/      # Public website pages and home view
