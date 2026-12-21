@@ -41,6 +41,9 @@ INSTALLED_APPS = [
     'web.apps.content',
     'web.apps.learners',
     'web.apps.enquiries',
+    'web.apps.customers',
+    'web.apps.orders',
+    'web.apps.payments',
     'web.apps.admin_web',
     'api.resources',
     'api.authentication',
@@ -125,6 +128,9 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 STATICFILES_DIRS = [BASE_DIR.parent / 'static']
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR.parent / 'media'
 
 
 # Email
