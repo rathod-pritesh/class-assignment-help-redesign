@@ -1,0 +1,41 @@
+<footer class="border-top bg-light mt-5 py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <h2 class="h6 fw-semibold">Class Assignment Help</h2>
+        <p class="text-muted small mb-2">
+          Coursework guides, code reviews, and editing support for students.
+        </p>
+        <p class="text-muted small mb-0">
+          Ahmedabad, India<br>
+          support@classassignmenthelp.work
+        </p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="h6 fw-semibold">Pages</h2>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="{% url 'content:home' %}">Home</a></li>
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="#services">Services</a></li>
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="#pricing">Pricing</a></li>
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-4">
+        <h2 class="h6 fw-semibold">Account</h2>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="{% url 'customers:login' %}">Log in</a></li>
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="{% url 'customers:register' %}">Register</a></li>
+          <li class="mb-1"><a class="text-decoration-none text-dark" href="{% url 'orders:index' %}">Submit order</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="my-4">
+    <div class="d-flex flex-wrap justify-content-between small text-muted">
+      <span>Class Assignment Help</span>
+      <span>Built for coursework organization</span>
+    </div>
+  </div>
+</footer>

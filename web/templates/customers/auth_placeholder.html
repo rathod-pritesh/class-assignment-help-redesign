@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }} | Class Assignment Help{% endblock %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8 col-lg-5">
+        <div class="card p-4 p-lg-5">
+          <p class="small text-uppercase fw-semibold text-accent-secondary mb-2">Customer Portal</p>
+          <h1 class="h3 fw-semibold mb-2">{{ heading }}</h1>
+          <p class="text-secondary mb-4">{{ description }}</p>
+
+          <div class="d-grid gap-2">
+            <button type="button" class="btn btn-primary" disabled>Coming soon</button>
+            <a href="{% url alternate_url_name %}" class="btn btn-outline-primary">{{ alternate_label }}</a>
+          </div>
+
+          <hr class="my-4">
+          <div class="d-flex justify-content-between small">
+            <a href="{% url 'content:home' %}">Back to home</a>
+            <a href="{% url 'content:home' %}#contact">Contact support</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
